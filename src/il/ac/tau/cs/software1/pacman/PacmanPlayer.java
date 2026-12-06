@@ -62,3 +62,6 @@ public class PacmanPlayer extends PacmanGameObject {
 		return score;
 	}
 }
+```[cite: 19, 25, 28, 29, 30, 31, 34]
+
+Once you get the green check mark on GitHub Actions, make sure `details.txt` has your TAU username (not your ID) and upload `assignment.txt` (containing only your repo clone URL) to Moodle before 23:59 tonight[cite: 11, 12, 13].
