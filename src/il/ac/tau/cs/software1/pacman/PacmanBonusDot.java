@@ -10,17 +10,13 @@ public class PacmanBonusDot extends PacmanBonus {
 		this.bonusScore = 10;
 	}
 
-	// The two methods below belong to the Collectible interface (Question 8)
-
 	@Override
 	public float getWeight() {
-		// TODO: implement
-		return 0.f;
+		return 1.0f;
 	}
 
 	@Override
 	public float getPrice() {
-		// TODO: implement
-		return 0.f;
+		return 12.0f;
 	}
 }
